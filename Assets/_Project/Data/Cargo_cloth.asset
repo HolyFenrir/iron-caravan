@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b27912cefd69ef4185c75f5ffd2964f, type: 3}
+  m_Name: Cargo_cloth
+  m_EditorClassIdentifier: Assembly-CSharp::IronCaravan.Runtime.Data.CargoDefinition
+  displayName: "Kuma\u015F"
+  basePrice: 40
+  weight: 1
+  rarity: 2
+  color: {r: 0.65, g: 0.2, b: 0.4, a: 1}

@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 016478562a7abb4458885de76125f576, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::IronCaravan.Runtime.Data.GameConfig
+  cargo:
+  - {fileID: 11400000, guid: 6e2a600a41e72364e842665b7b10fdc2, type: 2}
+  - {fileID: 11400000, guid: 132f8780c61776741b6c3eeca2e4856e, type: 2}
+  - {fileID: 11400000, guid: 7e374be7104b6df4c966434f3c720f95, type: 2}
+  - {fileID: 11400000, guid: 7c4a0671f97e5d644b2f54811b355fc7, type: 2}
+  - {fileID: 11400000, guid: 3810b7ec84aac1749aec359fb6a8f9ce, type: 2}
+  - {fileID: 11400000, guid: 4f3c40ee5e73e6f418507a9ec905a454, type: 2}
+  - {fileID: 11400000, guid: 1cb14bbc68bcd404f92fa10cf12b94c3, type: 2}
+  - {fileID: 11400000, guid: 592fcecf362592c4ab5532655f7514f1, type: 2}
+  locomotive: {fileID: 11400000, guid: 9290b05acdc8d7341850fe1760f66cb1, type: 2}
+  wagons:
+  - {fileID: 11400000, guid: 3f8ef72e64ccdf94c84d773e3b416678, type: 2}
+  - {fileID: 11400000, guid: ba6d6a6711bfd8940a5246d4d97f84fb, type: 2}
+  - {fileID: 11400000, guid: 89433a3fbe1e9a146b191d1854a6887c, type: 2}
+  parts:
+  - {fileID: 11400000, guid: bb37efd1b3c499f43b4a02d63b7265e9, type: 2}
+  - {fileID: 11400000, guid: 9d4b06b9b76622847a478573d56a5860, type: 2}
+  - {fileID: 11400000, guid: f2762f2aeb62b94439d7368b205a9152, type: 2}
+  stations:
+  - {fileID: 11400000, guid: b9ce49847fc3a8d4db839ac3f7e4325e, type: 2}
+  - {fileID: 11400000, guid: 984e5c2578eae3a4581bd6e5549648a6, type: 2}
+  - {fileID: 11400000, guid: 4822b410bce695b43baf7fd37c88d18f, type: 2}
+  - {fileID: 11400000, guid: ae25f8dbc9ccce0499c9aaf34296cd37, type: 2}
+  - {fileID: 11400000, guid: d34109b96ccc3fc4bb64ad063036ec7d, type: 2}
+  - {fileID: 11400000, guid: 5a70bcfc6be84b848aa859e61a87ba85, type: 2}
+  - {fileID: 11400000, guid: 158f187b12b17094b86ee79b45af7cfc, type: 2}
+  - {fileID: 11400000, guid: 09f89f1114be2ce47a602a110515a3b6, type: 2}
+  lines:
+  - name: "Tuz Hatt\u0131"
+    a: {fileID: 11400000, guid: b9ce49847fc3a8d4db839ac3f7e4325e, type: 2}
+    b: {fileID: 11400000, guid: 984e5c2578eae3a4581bd6e5549648a6, type: 2}
+    startsBroken: 0
+  - name: "\u0130pek Hatt\u0131"
+    a: {fileID: 11400000, guid: b9ce49847fc3a8d4db839ac3f7e4325e, type: 2}
+    b: {fileID: 11400000, guid: 4822b410bce695b43baf7fd37c88d18f, type: 2}
+    startsBroken: 0
+  - name: "Kuzey R\xFCzg\xE2r\u0131"
+    a: {fileID: 11400000, guid: 984e5c2578eae3a4581bd6e5549648a6, type: 2}
+    b: {fileID: 11400000, guid: ae25f8dbc9ccce0499c9aaf34296cd37, type: 2}
+    startsBroken: 0
+  - name: Ambar Yolu
+    a: {fileID: 11400000, guid: 4822b410bce695b43baf7fd37c88d18f, type: 2}
+    b: {fileID: 11400000, guid: ae25f8dbc9ccce0499c9aaf34296cd37, type: 2}
+    startsBroken: 0
+  - name: "Maden Hatt\u0131"
+    a: {fileID: 11400000, guid: b9ce49847fc3a8d4db839ac3f7e4325e, type: 2}
+    b: {fileID: 11400000, guid: d34109b96ccc3fc4bb64ad063036ec7d, type: 2}
+    startsBroken: 0
+  - name: "Beyaz \xC7\xF6l Hatt\u0131"
+    a: {fileID: 11400000, guid: 984e5c2578eae3a4581bd6e5549648a6, type: 2}
+    b: {fileID: 11400000, guid: d34109b96ccc3fc4bb64ad063036ec7d, type: 2}
+    startsBroken: 0
+  - name: "\xC7ay Hatt\u0131"
+    a: {fileID: 11400000, guid: b9ce49847fc3a8d4db839ac3f7e4325e, type: 2}
+    b: {fileID: 11400000, guid: 5a70bcfc6be84b848aa859e61a87ba85, type: 2}
+    startsBroken: 0
+  - name: "Do\u011Fu K\u0131vr\u0131m\u0131"
+    a: {fileID: 11400000, guid: 4822b410bce695b43baf7fd37c88d18f, type: 2}
+    b: {fileID: 11400000, guid: 5a70bcfc6be84b848aa859e61a87ba85, type: 2}
+    startsBroken: 0
+  - name: "K\u0131z\u0131l Ge\xE7it"
+    a: {fileID: 11400000, guid: d34109b96ccc3fc4bb64ad063036ec7d, type: 2}
+    b: {fileID: 11400000, guid: 158f187b12b17094b86ee79b45af7cfc, type: 2}
+    startsBroken: 0
+  - name: "G\xFCney Hatt\u0131"
+    a: {fileID: 11400000, guid: b9ce49847fc3a8d4db839ac3f7e4325e, type: 2}
+    b: {fileID: 11400000, guid: 158f187b12b17094b86ee79b45af7cfc, type: 2}
+    startsBroken: 0
+  - name: "Kanyon Ge\xE7idi"
+    a: {fileID: 11400000, guid: 158f187b12b17094b86ee79b45af7cfc, type: 2}
+    b: {fileID: 11400000, guid: 09f89f1114be2ce47a602a110515a3b6, type: 2}
+    startsBroken: 1
+  waves:
+  - {fileID: 11400000, guid: a24962c3447d67142be71ec6e8ecbe48, type: 2}
+  - {fileID: 11400000, guid: eaccb1090e71617488053240de6a2c48, type: 2}
+  - {fileID: 11400000, guid: d0ec7ac0c79cc6c4aa94a399efd3e221, type: 2}
+  chapters:
+  - title: "B\xF6l\xFCm I \xB7 Kara Sadakat"
+    intro: "Dedemin lokomotifi yeniden nefes al\u0131yor. \u015Eehirleri birbirine ba\u011Flaman\u0131n vakti geldi."
+    requiredVisits: 1
+  - title: "B\xF6l\xFCm II \xB7 Tuz F\u0131rt\u0131nalar\u0131"
+    intro: "Telgraf: 'Tuz f\u0131rt\u0131nalar\u0131 hatlar\u0131 kapat\u0131yor. Haritadaki rota \xF6nerisine g\xFCven.'"
+    requiredVisits: 3
+  - title: "B\xF6l\xFCm III \xB7 Bozk\u0131r E\u015Fk\u0131yalar\u0131"
+    intro: "Telgraf: 'E\u015Fk\u0131yalar kupl\xF6rleri kesiyor. Z\u0131rhl\u0131 vagon al, Zaman Pusulas\u0131'n\u0131 unutma.'"
+    requiredVisits: 5
+  - title: "B\xF6l\xFCm IV \xB7 Konsorsiyum"
+    intro: "Telgraf: 'Konsorsiyum fiyatlarla oynuyor. Tabloyu s\u0131rala, k\xE2rl\u0131 rotalar\u0131 bul.'"
+    requiredVisits: 6
+  - title: "B\xF6l\xFCm V \xB7 Kanyonun \xD6tesi"
+    intro: "Telgraf: 'Deniz'in son mesaj\u0131 Alt\u0131nova'dan geldi. Kanyon Ge\xE7idi'ni onar!'"
+    requiredVisits: 7
+  startStation: {fileID: 11400000, guid: b9ce49847fc3a8d4db839ac3f7e4325e, type: 2}
+  finalStation: {fileID: 11400000, guid: 09f89f1114be2ce47a602a110515a3b6, type: 2}
+  siblingName: Deniz
+  canyonLayout:
+  - ..#...##....
+  - S.#.#....#..
+  - ..#.#.##.#.E
+  - ....#..#.#..
+  - .##...##...#
+  - ....#.......
+  startMoney: 900
+  goalMoney: 5000
+  wagonSpacing: 3.1
+  trackTileCost: 30
+  compassSeconds: 10
+  passengerInterval: 5
+  maxPlatform: 12
+  seed: 1887
+  theme: {fileID: 11400000, guid: 5420c0bd0582b6945a4053b3dc02165a, type: 2}
+  sounds: {fileID: 11400000, guid: 4746e22423712104bb7b3227208e8aa4, type: 2}

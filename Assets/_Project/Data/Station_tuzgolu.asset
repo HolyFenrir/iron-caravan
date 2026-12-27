@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5096a99b38987a44c832427345c0c4d1, type: 3}
+  m_Name: Station_tuzgolu
+  m_EditorClassIdentifier: Assembly-CSharp::IronCaravan.Runtime.Data.StationDefinition
+  displayName: "Tuzg\xF6l\xFC"
+  description: "Beyaz \xE7\xF6l\xFCn k\u0131y\u0131s\u0131nda tuz i\u015F\xE7ileri kasabas\u0131."
+  mapPosition: {x: -175, y: 110}
+  produces:
+  - {fileID: 11400000, guid: 132f8780c61776741b6c3eeca2e4856e, type: 2}
+  demands:
+  - {fileID: 11400000, guid: 6e2a600a41e72364e842665b7b10fdc2, type: 2}
+  - {fileID: 11400000, guid: 7c4a0671f97e5d644b2f54811b355fc7, type: 2}
+  banditRisk: 0.25
+  hasWorkshop: 0
+  roofColor: {r: 0.62, g: 0.57164, b: 0.24799998, a: 1}

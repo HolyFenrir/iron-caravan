@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfdb4b5f987e6d34eb897620c11b33b2, type: 3}
+  m_Name: SoundBank
+  m_EditorClassIdentifier: Game.Runtime::IronCaravan.Runtime.Data.SoundBank
+  <Engine>k__BackingField: {fileID: 8300000, guid: 36ffc0d1c9e1d4b4db3ea2a71cf033d2, type: 3}
+  <Wind>k__BackingField: {fileID: 8300000, guid: 35bd92bc24a0d604db6342c19c01f7a2, type: 3}
+  <Whistle>k__BackingField: {fileID: 8300000, guid: 4a59defa9f2670943874096a2289e12a, type: 3}
+  <Shot>k__BackingField: {fileID: 8300000, guid: 3b25190b8ba4c284c9eb2b8081374fe8, type: 3}
+  <Coal>k__BackingField: {fileID: 8300000, guid: 742964c901d5c6b4baff96290ae4f36c, type: 3}
+  <Bell>k__BackingField: {fileID: 8300000, guid: 78de56d84e6477f40b16e7e2b8497652, type: 3}

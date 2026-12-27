@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41948cef373716b45a9b44575cc6d7eb, type: 3}
+  m_Name: Wagon_wagon_passenger
+  m_EditorClassIdentifier: Assembly-CSharp::IronCaravan.Runtime.Data.WagonDefinition
+  displayName: Yolcu Vagonu
+  kind: 1
+  mass: 10
+  capacity: 10
+  price: 350
+  defense: 0
+  power: 0
+  maxSpeed: 0
+  prefab: {fileID: 4149479009669671378, guid: 193d25abe30c0c146a08bf8f57ac18b5, type: 3}

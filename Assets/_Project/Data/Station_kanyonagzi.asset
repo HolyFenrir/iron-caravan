@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5096a99b38987a44c832427345c0c4d1, type: 3}
+  m_Name: Station_kanyonagzi
+  m_EditorClassIdentifier: Assembly-CSharp::IronCaravan.Runtime.Data.StationDefinition
+  displayName: "Kanyona\u011Fz\u0131"
+  description: "B\xFCy\xFCk Deprem'in yard\u0131\u011F\u0131 kanyonun e\u015Fi\u011Fi."
+  mapPosition: {x: -65, y: -230}
+  produces:
+  - {fileID: 11400000, guid: 1cb14bbc68bcd404f92fa10cf12b94c3, type: 2}
+  demands:
+  - {fileID: 11400000, guid: 592fcecf362592c4ab5532655f7514f1, type: 2}
+  - {fileID: 11400000, guid: 4f3c40ee5e73e6f418507a9ec905a454, type: 2}
+  banditRisk: 0.35
+  hasWorkshop: 0
+  roofColor: {r: 0.47863996, g: 0.24799998, b: 0.62, a: 1}
